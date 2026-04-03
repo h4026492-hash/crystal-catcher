@@ -1,4 +1,4 @@
-# Glass Cube From Scratch
+# Crystal-catcher
 
 This is a clean browser version of the iridescent glass cube project built with React, Vite, React Three Fiber, and Drei.
 
