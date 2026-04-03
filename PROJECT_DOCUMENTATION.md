@@ -5,6 +5,8 @@
 
 Players use their webcam and physical hand movements to control a 3D Glass Cube on screen. The goal is to catch various falling crystals to rack up points, unlock achievements, and level up, while avoiding missing crystals which deplete the player's lives. The project bridges the gap between modern WebGL graphics and accessible computer vision running locally in the browser.
 
+**Live Demo:** [Crystal Catcher on Vercel](https://crystal-catcher.vercel.app/)
+
 ---
 
 ## 2. Technical Stack
